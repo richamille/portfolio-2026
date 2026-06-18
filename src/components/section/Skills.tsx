@@ -51,6 +51,12 @@ const Skills = () => {
     };
   }, []);
 
+  const skillImages = [
+    { src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg', alt: 'Angular' },
+    { src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg', alt: 'C#' },
+    { src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg', alt: 'TypeScript' },
+  ];
+
   return (
     <section ref={sectionRef} id="skills" className="min-h-screen py-20 relative" style={{
       background: themeColors.background.sections?.skills || themeColors.background.gradient,
@@ -79,7 +85,7 @@ const Skills = () => {
             willChange: 'transform',
           }}
         >
-          <DomeGallery />
+          <DomeGallery images={skillImages} grayscale={false} />
           {/* Faded edges overlay with performance-optimized blending */}
           <div
             className="absolute inset-0 pointer-events-none"

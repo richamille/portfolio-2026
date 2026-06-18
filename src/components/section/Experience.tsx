@@ -8,34 +8,34 @@ const Experience = () => {
   const themeColors = useThemeColors();
   const experiences = [
     {
-      title: "Your Job Title",
-      company: "Company Name",
-      location: "City, State",
-      period: "Month Year - Month Year",
+      title: "Developer",
+      company: "MyRepsoft",
+      location: "Auckland, New Zealand ",
+      period: "June 2026 - Current",
       description: [
-        "Description of your role and accomplishments",
+        "Programming with Angular and C#",
       ]
     },
     {
-      title: "Your Job Title",
-      company: "Company Name",
-      location: "City, State",
-      period: "Month Year - Month Year",
+      title: "Intern Developer",
+      company: "Bridge Digital Transformations, Inc.",
+      location: "Tagum City, Philippines",
+      period: "February 2026 - May 2026",
       description: [
-        "Description of your role and accomplishments",
-        "Another accomplishment or responsibility",
-        "One more key achievement",
+        "Programmed with React",
+        "Created Business Requirements Documents catered to clientele needs",
+        "Conducted Quality Assurance Testing for existing systems"
       ]
     },
     {
-      title: "Your Job Title",
-      company: "Company Name",
-      location: "City, State",
-      period: "Month Year - Month Year",
+      title: "League of English Mavens - Graphic Designer",
+      company: "Maryknoll College of Panabo Imc.",
+      location: "Panabo City, Philippines",
+      period: "2021 - 2022",
       description: [
-        "Description of your role and accomplishments",
-        "Another accomplishment or responsibility",
-        "One more key achievement",
+        "Created Posters advertised by the School", 
+        "Designed Event Pamphlets",
+        "Designed Brochures and Visual Resources for Meetings"
       ]
     }
   ];

@@ -229,33 +229,33 @@ const Projects = () => {
   // project data - these are the main cards
   const projects = [
     {
-      title: "Project One",
-      description: "A brief description of your first project. Highlight the key features and what makes it unique.",
-      technologies: ["React", "TypeScript", "Node.js", "MongoDB"],
+      title: "TaskHive",
+      description: "A task tracker system where tasks swarm together and productivity thrives.",
+      technologies: ["Java"],
       icon: comingSoon,
       detailsUrl: "/projects/project-one",
       githubUrl: socialLinks.repositories.projectOne
     },
     {
-      title: "Project Two",
-      description: "A brief description of your second project. Highlight the key features and what makes it unique.",
-      technologies: ["Python", "Flask", "PostgreSQL", "Docker"],
+      title: "Brewscape",
+      description: "A web system for a coffee shop—showcasing its mission, methods, history, menu, owners, feedback section, and a gallery of the café.",
+      technologies: ["HTML", "CSS"],
       icon: comingSoon,
       detailsUrl: "/projects/project-two",
       githubUrl: socialLinks.repositories.projectTwo
     },
     {
-      title: "Project Three",
-      description: "A brief description of your third project. Highlight the key features and what makes it unique.",
-      technologies: ["JavaScript", "Express", "AWS", "Tailwind CSS"],
+      title: "Customer Service Ticketing System",
+      description: "A web system for Pawsome pet shop's customer service department—connecting admins, department heads, service agents, and customers.",
+      technologies: ["PHP", "Laravel"],
       icon: comingSoon,
       detailsUrl: "/projects/project-three",
       githubUrl: socialLinks.repositories.projectThree
     },
     {
-      title: "Project Four",
-      description: "A brief description of your fourth project. Highlight the key features and what makes it unique.",
-      technologies: ["C++", "CMake", "OpenGL"],
+      title: "iPWDRS",
+      description: "Smart PWD Registry System with Geoanalytics and Forecasting of Disability Types. Served as System Data Analyst using SARIMA, Prophet, and XGBoost models.",
+      technologies: ["React", "Flutter", "Django", "Leaflet.js", "scikit-learn", "PostgreSQL"],
       icon: comingSoon,
       detailsUrl: "/projects/project-four",
       githubUrl: socialLinks.repositories.projectFour
