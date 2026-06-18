@@ -29,7 +29,7 @@ const Experience = () => {
     },
     {
       title: "League of English Mavens - Graphic Designer",
-      company: "Maryknoll College of Panabo Imc.",
+      company: "Maryknoll College of Panabo, Inc.",
       location: "Panabo City, Philippines",
       period: "2021 - 2022",
       description: [
